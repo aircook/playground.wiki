@@ -49,3 +49,4 @@ ssh-rsa 키값 test1 ssh-rsa 키값 test2 ssh-rsa 키값 계정명@DESKTOP-12345
 
 <img width="1069" height="991" alt="image" src="https://github.com/user-attachments/assets/cc910e30-449d-44ce-84e6-1935d80872c0" />
 
+ssh 공개키를 서버에 등록하면 password를 물어보지 않음
