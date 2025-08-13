@@ -47,5 +47,5 @@ ssh-rsa 키값 test1 ssh-rsa 키값 test2 ssh-rsa 키값 계정명@DESKTOP-12345
 
 `C:\>ssh user@***.***.***.*** "ls -al"`
 
-<img width="1065" height="966" alt="image" src="https://github.com/user-attachments/assets/5e38e00a-d716-415d-833e-761b5e63a37c" />
+<img width="1069" height="991" alt="image" src="https://github.com/user-attachments/assets/cc910e30-449d-44ce-84e6-1935d80872c0" />
 
