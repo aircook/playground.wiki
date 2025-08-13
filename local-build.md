@@ -2,9 +2,9 @@
 
 ### 로컬에서 gradlew.bat를 통해 빌드를 진행하는 방법
 
-`C:\lnc\workspace\lnc-ghalp-sv>gradlew.bat clean war`
+`C:\foo\workspace\foo-bar-sv>gradlew.bat clean war`
 
-<img width="1512" height="347" alt="image" src="https://github.com/user-attachments/assets/702604bc-e91f-4c51-abbb-a7db4a11b13a" />
+<img width="1064" height="364" alt="image" src="https://github.com/user-attachments/assets/5217cc2e-90f8-4bd6-8036-19bda4ec1a87" />
 
 ***
 
@@ -12,10 +12,11 @@
 
 ### scp 명령어로 서버에 파일을 전송하는 방법
 
-`C:\lnc\workspace\lnc-ghalp-sv>scp .\build\libs\lnc-ghalp-sv-0.0.1.war apuser@***.***.***.***:/wasapp/ghalp-svc/sv`
+`C:\foo\workspace\foo-bar-sv>scp .\build\libs\foo-bar-sv-0.0.1.war user@***.***.***.***:/wasapp/bar-svc/sv`
 
-<img width="1369" height="513" alt="image" src="https://github.com/user-attachments/assets/c842806c-01be-4e14-9f73-d6ee0f2d51dc" />
+<img width="1068" height="511" alt="image" src="https://github.com/user-attachments/assets/7536d144-2ef5-49c0-8f3b-13e1343331e9" />
 
+***
 
 ## ssh-keygen
 
@@ -23,7 +24,7 @@
 
 `C:\>ssh-keygen -t rsa -b 4096 -C "aircook@gmail.com"`
 
-<img width="822" height="958" alt="image" src="https://github.com/user-attachments/assets/e5dfbaf1-dd68-40a3-8a13-15e18c3215e2" />
+<img width="1065" height="966" alt="image" src="https://github.com/user-attachments/assets/4b447b93-6198-4382-91c7-98a82c3c225d" />
 
 여러개의 키파일이 있고, 공개키를 등록하는것은 굉장히 간단합니다.
 먼저, 계정 폴더로 이동 후 ".ssh/authorized_keys"을 열어주세요.
@@ -36,7 +37,7 @@
 ssh-rsa 키값 test1 ssh-rsa 키값 test2 ssh-rsa 키값 계정명@DESKTOP-123456
 
 대상서버의 
-/app/apuser/.ssh/authorized_keys 파일에 id_rsa.pub에 기록된 공개키를 저장해준다.
+/app/user/.ssh/authorized_keys 파일에 id_rsa.pub에 기록된 공개키를 저장해준다.
 
 ***
 
@@ -44,8 +45,7 @@ ssh-rsa 키값 test1 ssh-rsa 키값 test2 ssh-rsa 키값 계정명@DESKTOP-12345
 
 ### ssh 명령어를 통해 서버에 명령을 내리는 방법
 
-`C:\>ssh apuser@***.***.***.*** "ls -al"`
+`C:\>ssh user@***.***.***.*** "ls -al"`
 
-<img width="913" height="988" alt="image" src="https://github.com/user-attachments/assets/f74f06c6-4bd0-4d1d-90ff-9031e42315c2" />
-
+<img width="1065" height="966" alt="image" src="https://github.com/user-attachments/assets/5e38e00a-d716-415d-833e-761b5e63a37c" />
 
